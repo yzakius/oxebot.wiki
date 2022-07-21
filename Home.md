@@ -1,1 +1,1 @@
-Welcome to the oxebot wiki!
+- [Instalação](Instalação)
